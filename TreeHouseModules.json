@@ -2,21 +2,21 @@
   "SchemaVersion": 1,
   "Modules": [
     {
-      "Author": "Joyy",
-      "Sha256": "AA3CFD1308B2E0B354534DAF82D4CEED77DC69AC61D5D320B0B0E98A013E9C36",
-      "RepositoryURL": "https://github.com/Joyyxxx/Joyyxxx",
-      "ApiVersion": 1,
       "File": "Modules/xxtools.dll",
-      "Version": "1.0.0.21",
+      "Sha256": "AA2AC23E30AFF7BE9E006DE1F36AAEA2ED01583F099FDF1A9D9F83842A9ACA21",
+      "RepositoryURL": "https://github.com/Joyyxxx/Joyyxxx",
       "Localization": {
         "Translations": {},
         "Source": {
-          "Title": "XXtools",
-          "Description": "视距、传送、副本助手与日常。"
+          "Description": "视距、传送、副本助手与日常。",
+          "Title": "XXtools"
         }
       },
+      "Version": "1.0.0.22",
+      "ApiVersion": 1,
       "InternalName": "MotionCameraLocal",
-      "MinimumOmniVersion": "1.2.1.2"
+      "MinimumOmniVersion": "1.2.1.2",
+      "Author": "Joyy"
     }
   ]
 }
