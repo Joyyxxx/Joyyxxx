@@ -1,9 +1,11 @@
 {
   "Modules": [
     {
-      "Sha256": "D6DB547D9B7B08993774A0D1B6E2F8B88B0A0449F2464A0542DD815E7315828D",
-      "ApiVersion": 1,
+      "Version": "1.0.1.6",
+      "Sha256": "48B1EFDF6788E88D275EC465D437376CD9137206ACA19566665E44ABF98A1074",
       "InternalName": "MotionCameraLocal",
+      "RepositoryURL": "https://github.com/Joyyxxx/Joyyxxx",
+      "File": "Modules/xxtools.dll",
       "Localization": {
         "Translations": {},
         "Source": {
@@ -11,11 +13,9 @@
           "Description": "视距、传送、副本助手、战斗辅助与日常。"
         }
       },
-      "Version": "1.0.1.5",
-      "Author": "Joyy",
-      "RepositoryURL": "https://github.com/Joyyxxx/Joyyxxx",
       "MinimumOmniVersion": "1.2.1.2",
-      "File": "Modules/xxtools.dll"
+      "Author": "Joyy",
+      "ApiVersion": 1
     }
   ],
   "SchemaVersion": 1
