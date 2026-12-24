@@ -17,6 +17,23 @@
       "File": "Modules/xxtools.dll",
       "MinimumOmniVersion": "1.2.1.2",
       "Version": "1.0.1.7"
+    },
+    {
+      "Author": "Joyy",
+      "InternalName": "XXLayout",
+      "Localization": {
+        "Source": {
+          "Description": "按预设切换游戏窗口布局和热键栏，并单独保存插件等全局配置。",
+          "Title": "界面布局"
+        },
+        "Translations": {}
+      },
+      "Sha256": "013CE22C8BCCC73973F325D7EFECC37BFD070E8A7905CBEDD07177702FC863EC",
+      "ApiVersion": 1,
+      "RepositoryURL": "https://github.com/Joyyxxx/Joyyxxx",
+      "File": "Modules/XXLayout.dll",
+      "MinimumOmniVersion": "1.2.3.1",
+      "Version": "1.0.4.0"
     }
   ]
 }
